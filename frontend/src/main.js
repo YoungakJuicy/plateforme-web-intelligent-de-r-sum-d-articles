@@ -1,8 +1,12 @@
-import './assets/main.css'
-import axios from 'axios'
-import VueAxios from  vue-axios
 import { createApp } from 'vue'
 import App from './App.vue'
+import './assets/main.css'
+import router from '../Routes'
 
-createApp(App).mount('#app')
-//axios.defaults.baseURL='htpp://localhost:8000'
+const app = createApp(App)
+
+app.use(router) // 👉 Ajoute le router à l'application
+app.mount('#app')
+
+
+
